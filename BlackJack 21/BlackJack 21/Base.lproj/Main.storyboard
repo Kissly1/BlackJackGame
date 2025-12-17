@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="BlackJack_21" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="Zrj-MQ-jYl">
+                                <rect key="frame" x="20" y="178" width="364" height="120"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="120" id="eWE-4i-CVC"/>
+                                </constraints>
+                            </stackView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Dealer Score: 0" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="8kB-dg-2Ii">
+                                <rect key="frame" x="20" y="148" width="156.66666666666666" height="26.333333333333343"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="22"/>
+                                <color key="textColor" white="0.66666666666666663" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="6ig-RZ-yRj">
+                                <rect key="frame" x="20" y="549" width="364" height="85"/>
+                            </stackView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Player Score: 0" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dyG-ng-l0e">
+                                <rect key="frame" x="20" y="515.66666666666663" width="154" height="26.333333333333371"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="22"/>
+                                <color key="textColor" white="0.66666666666666663" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="M7d-oo-Bpb">
+                                <rect key="frame" x="20" y="684" width="364" height="150"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="GaS-0d-j0z">
+                                        <rect key="frame" x="0.0" y="0.0" width="83.666666666666671" height="150"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Hit">
+                                            <color key="baseForegroundColor" white="0.66666666669999997" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="hitTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="VJR-n0-O82"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Hlu-eC-4e4">
+                                        <rect key="frame" x="93.666666666666686" y="0.0" width="83.333333333333314" height="150"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Stand">
+                                            <color key="baseForegroundColor" white="0.66666666669999997" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="standTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Icl-0G-aZw"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="XNJ-f5-vxu">
+                                        <rect key="frame" x="187" y="0.0" width="83.666666666666686" height="150"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Double">
+                                            <color key="baseForegroundColor" white="0.66666666669999997" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="doubleTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="ysA-fu-WuP"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="yMp-y4-gyV">
+                                        <rect key="frame" x="280.66666666666669" y="0.0" width="83.333333333333314" height="150"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Split">
+                                            <color key="baseForegroundColor" white="0.66666666669999997" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="splitTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="BmS-g5-8NQ"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="y95-9x-ee3">
+                                <rect key="frame" x="152" y="624" width="112" height="50"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="50" id="rPH-3X-BFP"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="DEAL">
+                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="30"/>
+                                    <color key="baseForegroundColor" white="0.66666666669999997" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="dealTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="lnX-mG-20G"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="$1000" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="sEA-bo-UqK">
+                                <rect key="frame" x="152" y="306" width="100" height="36"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="30"/>
+                                <color key="textColor" systemColor="systemGreenColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="cWt-bg-Usm">
+                                <rect key="frame" x="96" y="371" width="211" height="110"/>
+                                <subviews>
+                                    <button opaque="NO" tag="100" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Kt3-cy-nmu">
+                                        <rect key="frame" x="0.0" y="0.0" width="65" height="110"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="$100">
+                                            <color key="baseForegroundColor" systemColor="systemPinkColor"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="chipTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="ReZ-fo-KiQ"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" tag="200" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="rkk-Vh-DvY">
+                                        <rect key="frame" x="73" y="0.0" width="65" height="110"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="$200">
+                                            <color key="baseForegroundColor" systemColor="systemPinkColor"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="chipTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="E1I-8q-59n"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" tag="500" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="9ZQ-cP-GB8">
+                                        <rect key="frame" x="146" y="0.0" width="65" height="110"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="$500">
+                                            <color key="baseForegroundColor" systemColor="systemPinkColor"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="chipTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="mAd-JR-3Fm"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="250" id="VHZ-zE-YRJ"/>
+                                </constraints>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" name="AppBackground"/>
+                        <constraints>
+                            <constraint firstItem="dyG-ng-l0e" firstAttribute="top" secondItem="cWt-bg-Usm" secondAttribute="bottom" constant="34.670000000000002" id="8p3-V6-d24"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="M7d-oo-Bpb" secondAttribute="trailing" constant="20" id="9fd-du-sJU"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="y95-9x-ee3" secondAttribute="trailing" constant="140" id="DdF-m8-JzA"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="6ig-RZ-yRj" secondAttribute="trailing" constant="20" id="Dlz-bv-L0b"/>
+                            <constraint firstItem="M7d-oo-Bpb" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="20" id="HaT-Dd-VBm"/>
+                            <constraint firstItem="y95-9x-ee3" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="152" id="J6M-Up-0im"/>
+                            <constraint firstItem="Zrj-MQ-jYl" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="20" id="R04-w1-BeB"/>
+                            <constraint firstItem="M7d-oo-Bpb" firstAttribute="bottom" secondItem="6Tk-OE-BBY" secondAttribute="bottom" constant="50" id="TKs-Hh-bmM"/>
+                            <constraint firstItem="Zrj-MQ-jYl" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="60" id="TQY-se-PHb"/>
+                            <constraint firstItem="cWt-bg-Usm" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="96" id="Ti6-e1-jE7"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="cWt-bg-Usm" secondAttribute="trailing" constant="97" id="WWi-3W-kzH"/>
+                            <constraint firstItem="M7d-oo-Bpb" firstAttribute="top" secondItem="6ig-RZ-yRj" secondAttribute="bottom" constant="50" id="YwJ-2b-s57"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="y95-9x-ee3" secondAttribute="bottom" constant="110" id="al3-VR-AeB"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="6ig-RZ-yRj" secondAttribute="bottom" constant="150" id="br7-gB-qUE"/>
+                            <constraint firstItem="y95-9x-ee3" firstAttribute="top" secondItem="dyG-ng-l0e" secondAttribute="bottom" constant="82" id="dtc-d1-T1S"/>
+                            <constraint firstItem="8kB-dg-2Ii" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="30" id="f1w-IH-lNP"/>
+                            <constraint firstItem="y95-9x-ee3" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="sEA-bo-UqK" secondAttribute="leading" id="fZ6-cx-D9U"/>
+                            <constraint firstItem="sEA-bo-UqK" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" constant="-102" id="iJq-mn-Sb0"/>
+                            <constraint firstItem="8kB-dg-2Ii" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="20" id="iQE-qW-Pe7"/>
+                            <constraint firstItem="6ig-RZ-yRj" firstAttribute="top" secondItem="dyG-ng-l0e" secondAttribute="bottom" constant="7" id="jAN-R5-d0X"/>
+                            <constraint firstItem="6ig-RZ-yRj" firstAttribute="centerX" secondItem="sEA-bo-UqK" secondAttribute="centerX" id="oAk-WO-trZ"/>
+                            <constraint firstItem="8kB-dg-2Ii" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="30" id="qGn-IZ-n0r"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="dyG-ng-l0e" secondAttribute="trailing" symbolic="YES" id="qHv-zk-yhx"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="Zrj-MQ-jYl" secondAttribute="trailing" constant="20" id="qnr-e5-YpU"/>
+                            <constraint firstItem="6ig-RZ-yRj" firstAttribute="leading" secondItem="dyG-ng-l0e" secondAttribute="leading" id="rx9-Tp-Efy"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" relation="greaterThanOrEqual" secondItem="8kB-dg-2Ii" secondAttribute="trailing" symbolic="YES" id="wZm-N7-lLB"/>
+                            <constraint firstItem="6ig-RZ-yRj" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="20" id="xHB-Ge-Vam"/>
+                            <constraint firstItem="cWt-bg-Usm" firstAttribute="top" secondItem="sEA-bo-UqK" secondAttribute="bottom" constant="29" id="xsf-2b-oFh"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="balanceLabel" destination="sEA-bo-UqK" id="vEZ-xb-HpA"/>
+                        <outlet property="chip100Button" destination="Kt3-cy-nmu" id="FF6-ts-WIZ"/>
+                        <outlet property="chip200Button" destination="rkk-Vh-DvY" id="yix-W0-Gce"/>
+                        <outlet property="chip500Button" destination="9ZQ-cP-GB8" id="tJf-J1-Jmy"/>
+                        <outlet property="dealButton" destination="y95-9x-ee3" id="w0s-F9-jKO"/>
+                        <outlet property="dealerScoreLabel" destination="8kB-dg-2Ii" id="yzy-y8-HJ3"/>
+                        <outlet property="dealerStackView" destination="Zrj-MQ-jYl" id="dTA-LK-igf"/>
+                        <outlet property="doubleButton" destination="XNJ-f5-vxu" id="uf5-dp-RBq"/>
+                        <outlet property="hitButton" destination="GaS-0d-j0z" id="3GS-yv-56t"/>
+                        <outlet property="playerScoreLabel" destination="dyG-ng-l0e" id="BRb-3X-Gn1"/>
+                        <outlet property="playerStackView" destination="6ig-RZ-yRj" id="zGU-1D-Eqf"/>
+                        <outlet property="splitButton" destination="yMp-y4-gyV" id="TxF-Eo-kAU"/>
+                        <outlet property="standButton" destination="Hlu-eC-4e4" id="XiB-fT-657"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="11" y="111"/>
+        </scene>
+    </scenes>
+    <resources>
+        <namedColor name="AppBackground">
+            <color red="0.054901960784313725" green="0.054901960784313725" blue="0.12156862745098039" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemGreenColor">
+            <color red="0.20392156859999999" green="0.78039215689999997" blue="0.34901960780000002" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemPinkColor">
+            <color red="1" green="0.1764705882" blue="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
